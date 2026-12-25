@@ -35,7 +35,7 @@ columns:
     description: '16 進のカラーコード'
   - name: geometry
     title: 形
-    description: '日本測地系2000（JGD2000）の経度・緯度'
+    description: '日本測地系2000（JGD2000、EPSG:4612）の経度・緯度'
   - name: source_url
     title: 取得した URL
   - name: source_sha256

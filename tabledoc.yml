@@ -5,11 +5,11 @@ title:
   en: Geological Survey of Japan, AIST - Seamless Digital Geological Map of Japan 1:200,000
 description:
   ja: |-
-    日本全国の地質の区分と断層などの線を、位置の形を持つテーブルにしたデータセットです。
+    日本全国の地質の区分と地質の境界・断層などの線を、位置の形を持つテーブルにしたデータセットです。
 
     出典：産総研地質調査総合センター、20万分の1日本シームレス地質図V2（https://gbank.gsj.jp/seamless/）。Queria が加工したものです。
   en: |-
-    Geological units and lines such as faults across Japan, as tables with geometries.
+    Geological units and lines such as boundaries and faults across Japan, as tables with geometries.
 
     Source: Geological Survey of Japan, AIST, Seamless Digital Geological Map of Japan V2 1:200,000 (https://gbank.gsj.jp/seamless/). Processed by Queria.
 topics:
