@@ -1,0 +1,31 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 地質図の線
+  en: Geological lines
+description:
+  ja: |-
+    20万分の1日本シームレス地質図V2 の線のデータです。1 行が 1 本の線です。地質の境界・断層・撓曲・海岸線・図郭が入っているので、断層だけを使うときは line_type を「実在断層」「伏在断層」「推定断層」で絞り込んでください。
+  en: |-
+    Lines of the Seamless Digital Geological Map of Japan V2. Each row is one line: a geological boundary, fault, flexure, shoreline or neat line. To use only faults, filter line_type_en to 'confirmed fault', 'concealed fault' and 'inferred fault'.
+sources: [seamless-geology]
+primary_key: [feature_index]
+columns:
+  - name: feature_index
+    title: ファイル内の番号
+  - name: line_type_code
+    title: 線の種類のコード
+    dimension: categorical
+  - name: line_type
+    title: 線の種類
+    dimension: categorical
+  - name: line_type_en
+    title: 線の種類（英語）
+  - name: geometry
+    title: 形
+    description: '日本測地系2000（JGD2000、EPSG:4612）の経度・緯度'
+  - name: source_url
+    title: 取得した URL
+  - name: source_sha256
+    title: 元のファイルの sha256
+  - name: map_updated_date
+    title: 地質図の更新日

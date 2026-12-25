@@ -1,0 +1,44 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 地質の区分の範囲
+  en: Geological units
+description:
+  ja: |-
+    20万分の1日本シームレス地質図V2 の面のデータです。1 行が 1 つの多角形で、凡例の形成時代・大区分・岩相を持ちます。縮尺 20 万分の 1 の図なので、敷地単位の地盤の判断には使えません。元のファイルのままの形のため、一部は ST_IsValid が false です（使う前に ST_MakeValid で直せます）。
+  en: |-
+    Polygons of the Seamless Digital Geological Map of Japan V2 (1:200,000). Each row is one polygon with the formation age, group and lithology of its legend. The scale is too small for judging the ground of an individual site. Geometries are as distributed, so some are not valid (ST_MakeValid repairs them).
+sources: [seamless-geology]
+primary_key: [feature_index]
+columns:
+  - name: feature_index
+    title: ファイル内の番号
+  - name: symbol
+    title: 凡例記号
+    dimension: categorical
+  - name: formation_age
+    title: 形成時代
+    dimension: categorical
+  - name: formation_age_en
+    title: 形成時代（英語）
+  - name: rock_group
+    title: 大区分
+    dimension: categorical
+  - name: rock_group_en
+    title: 大区分（英語）
+  - name: lithology
+    title: 岩相
+    dimension: categorical
+  - name: lithology_en
+    title: 岩相（英語）
+  - name: color
+    title: 標準の凡例の色
+    description: '16 進のカラーコード'
+  - name: geometry
+    title: 形
+    description: '日本測地系2000（JGD2000、EPSG:4612）の経度・緯度'
+  - name: source_url
+    title: 取得した URL
+  - name: source_sha256
+    title: 元のファイルの sha256
+  - name: map_updated_date
+    title: 地質図の更新日
