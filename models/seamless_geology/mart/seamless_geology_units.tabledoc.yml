@@ -11,34 +11,64 @@ sources: [seamless-geology]
 primary_key: [feature_index]
 columns:
   - name: feature_index
-    title: ファイル内の番号
+    title:
+      ja: ファイル内の番号
+      en: Number within file
   - name: symbol
-    title: 凡例記号
+    title:
+      ja: 凡例記号
+      en: Legend symbol
     dimension: categorical
   - name: formation_age
-    title: 形成時代
+    title:
+      ja: 形成時代
+      en: Formation age
     dimension: categorical
   - name: formation_age_en
-    title: 形成時代（英語）
+    title:
+      ja: 形成時代（英語）
+      en: Formation age (English)
   - name: rock_group
-    title: 大区分
+    title:
+      ja: 大区分
+      en: Major category
     dimension: categorical
   - name: rock_group_en
-    title: 大区分（英語）
+    title:
+      ja: 大区分（英語）
+      en: Major category (English)
   - name: lithology
-    title: 岩相
+    title:
+      ja: 岩相
+      en: Lithology
     dimension: categorical
   - name: lithology_en
-    title: 岩相（英語）
+    title:
+      ja: 岩相（英語）
+      en: Lithology (English)
   - name: color
-    title: 標準の凡例の色
-    description: '16 進のカラーコード'
+    title:
+      ja: 標準の凡例の色
+      en: Standard legend color
+    description:
+      ja: '16 進のカラーコード'
+      en: Hexadecimal color code
   - name: geometry
-    title: 形
-    description: '日本測地系2000（JGD2000、EPSG:4612）の経度・緯度'
+    title:
+      ja: 形
+      en: Shape
+    description:
+      ja: '日本測地系2000（JGD2000、EPSG:4612）の経度・緯度'
+      en: Longitude and latitude in Japanese Geodetic Datum 2000 (JGD2000, EPSG:4612)
   - name: source_url
-    title: 取得した URL
+    title:
+      ja: 取得した URL
+      en: Retrieved URL
   - name: source_sha256
-    title: 元のファイルの sha256
+    title:
+      ja: 元のファイルの sha256
+      en: sha256 of the source file
   - name: map_updated_date
-    title: 地質図の更新日
+    title:
+      ja: 地質図の更新日
+      en: Geological map update date

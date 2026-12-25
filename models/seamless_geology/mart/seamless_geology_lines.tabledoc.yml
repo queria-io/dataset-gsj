@@ -11,21 +11,39 @@ sources: [seamless-geology]
 primary_key: [feature_index]
 columns:
   - name: feature_index
-    title: ファイル内の番号
+    title:
+      ja: ファイル内の番号
+      en: Number within file
   - name: line_type_code
-    title: 線の種類のコード
+    title:
+      ja: 線の種類のコード
+      en: Line type code
     dimension: categorical
   - name: line_type
-    title: 線の種類
+    title:
+      ja: 線の種類
+      en: Line type
     dimension: categorical
   - name: line_type_en
-    title: 線の種類（英語）
+    title:
+      ja: 線の種類（英語）
+      en: Line type (English)
   - name: geometry
-    title: 形
-    description: '日本測地系2000（JGD2000、EPSG:4612）の経度・緯度'
+    title:
+      ja: 形
+      en: Shape
+    description:
+      ja: '日本測地系2000（JGD2000、EPSG:4612）の経度・緯度'
+      en: Longitude and latitude in Japanese Geodetic Datum 2000 (JGD2000, EPSG:4612)
   - name: source_url
-    title: 取得した URL
+    title:
+      ja: 取得した URL
+      en: Retrieved URL
   - name: source_sha256
-    title: 元のファイルの sha256
+    title:
+      ja: 元のファイルの sha256
+      en: sha256 of the source file
   - name: map_updated_date
-    title: 地質図の更新日
+    title:
+      ja: 地質図の更新日
+      en: Geological map update date
