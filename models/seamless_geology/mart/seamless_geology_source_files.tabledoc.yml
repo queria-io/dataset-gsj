@@ -1,0 +1,24 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 地質図の元のファイル
+  en: Source files of the geological map
+description:
+  ja: |-
+    seamless_geology の各テーブルの元にした zip です。各テーブルの source_sha256 列を sha256 列と結合できます。
+  en: |-
+    The zip file the seamless_geology tables are built from. Join source_sha256 of each table to sha256.
+sources: [seamless-geology]
+primary_key: [sha256]
+columns:
+  - name: source_url
+    title: 取得した URL
+  - name: page_url
+    title: 掲載されていたページの URL
+  - name: sha256
+    title: ファイルの sha256
+  - name: bytes
+    title: バイト数
+  - name: retrieved_at
+    title: 取得した日時
+  - name: map_updated_date
+    title: 地質図の更新日

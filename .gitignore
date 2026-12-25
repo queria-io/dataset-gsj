@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+target/
+dbt_packages/
+logs/
+.user.yml
+package-lock.yml
+.queria/
+.fdl/
+.env
+data/
+shared/
+*.duckdb

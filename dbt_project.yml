@@ -1,0 +1,20 @@
+name: "gsj"
+version: "1.0.0"
+
+profile: "gsj"
+
+model-paths: ["models"]
+macro-paths: ["shared/macros"]
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  public_names: true
+
+models:
+  gsj:
+    +database: gsj
+    # raw and stg are not published
+    +materialized: ephemeral
+    seamless_geology:
+      mart:
+        +materialized: table

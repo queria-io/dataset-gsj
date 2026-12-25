@@ -1,0 +1,24 @@
+name: Apply
+
+on:
+  push:
+    branches: [main]
+  # 地質図の更新は年に数回なので、月に 1 回取り直す
+  schedule:
+    - cron: "0 19 15 * *"
+  workflow_dispatch:
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    permissions:
+      contents: read
+      id-token: write
+    uses: queria-io/dataset-shared/.github/workflows/sync.yml@main
+    with:
+      dataset_name: gsj
+    secrets:
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
