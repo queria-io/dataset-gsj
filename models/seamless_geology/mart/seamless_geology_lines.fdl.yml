@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: seamless_geology.lines
 title:
   ja: 地質図の線
   en: Geological lines
