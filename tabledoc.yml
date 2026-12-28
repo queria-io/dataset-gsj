@@ -13,13 +13,22 @@ description:
 
     Source: Geological Survey of Japan, AIST, Seamless Digital Geological Map of Japan V2 1:200,000 (https://gbank.gsj.jp/seamless/). Processed by Queria.
 topics:
-  - 地質図
-  - 地質
-  - 岩相
-  - 断層
-  - 地盤
-  - 防災
-  - GIS
+  ja:
+    - 地質図
+    - 地質
+    - 岩相
+    - 断層
+    - 地盤
+    - 防災
+    - GIS
+  en:
+    - geological maps
+    - geology
+    - lithology
+    - faults
+    - ground conditions
+    - disaster prevention
+    - GIS
 language: ja
 licenses:
   - JP-GOV-STD-2.0
