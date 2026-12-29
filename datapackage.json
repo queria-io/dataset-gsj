@@ -1,0 +1,53 @@
+{
+  "name": "gsj",
+  "title": {
+    "ja": "産総研 地質調査総合センター 20万分の1日本シームレス地質図",
+    "en": "Geological Survey of Japan, AIST - Seamless Digital Geological Map of Japan 1:200,000"
+  },
+  "description": {
+    "ja": "日本全国の地質の区分と地質の境界・断層などの線を、位置の形を持つテーブルにしたデータセットです。\n\n出典：産総研地質調査総合センター、20万分の1日本シームレス地質図V2（https://gbank.gsj.jp/seamless/）。Queria が加工したものです。",
+    "en": "Geological units and lines such as boundaries and faults across Japan, as tables with geometries.\n\nSource: Geological Survey of Japan, AIST, Seamless Digital Geological Map of Japan V2 1:200,000 (https://gbank.gsj.jp/seamless/). Processed by Queria."
+  },
+  "topics": {
+    "ja": [
+      "地質図",
+      "地質",
+      "岩相",
+      "断層",
+      "地盤",
+      "防災",
+      "GIS"
+    ],
+    "en": [
+      "geological maps",
+      "geology",
+      "lithology",
+      "faults",
+      "ground conditions",
+      "disaster prevention",
+      "GIS"
+    ]
+  },
+  "language": "ja",
+  "licenses": [
+    "JP-GOV-STD-2.0"
+  ],
+  "sources": [
+    {
+      "id": "seamless-geology",
+      "title": "20万分の1日本シームレス地質図V2（産総研地質調査総合センター）",
+      "url": "https://gbank.gsj.jp/seamless/"
+    }
+  ],
+  "spatial_coverage": [
+    "JP"
+  ],
+  "update_frequency": "irregular",
+  "$schema": "https://fdl.queria.io/schemas/dataset/v1.json",
+  "fdl:id": "01a2b557-cb77-700a-9be3-09c9930da2d7",
+  "repository": "https://github.com/queria-io/dataset-gsj",
+  "fdl:dbt": {
+    "manifest": "target/manifest.json",
+    "sql": true
+  }
+}
